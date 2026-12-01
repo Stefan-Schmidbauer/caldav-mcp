@@ -326,5 +326,7 @@ proposes the bumps monthly.
 
 MIT — see [LICENSE](LICENSE).
 
+Private project, not part of any commercial offering; provided free of charge and as is, without warranty or support commitment.
+
 **Stefan Schmidbauer** — [GitHub](https://github.com/Stefan-Schmidbauer).
 Built with [Claude Code](https://claude.com/claude-code) as co-author.
