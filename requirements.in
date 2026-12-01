@@ -19,5 +19,5 @@ uvicorn==0.54.0
 # Both come with caldav, at these versions. Listed because server.py imports
 # them itself — to build events, and to find one occurrence of a series — so a
 # caldav release that drops or swaps one must not take them away unnoticed.
-icalendar==7.3.0
+icalendar==7.3.2
 recurring-ical-events==3.8.2
